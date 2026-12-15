@@ -1,0 +1,47 @@
+<!-- save-to: 04-build/evals/expected/harbor.md | commit: Write the expected answers. -->
+# Expected answer: Harbor & Co
+
+## Blockers a correct draft must list
+
+One per line. Use only these four words: missing-document, wrong-entity, screen-open, related-party. Write `none` if this file has no blockers.
+
+- missing-document
+- wrong-entity
+- screen-open
+- related-party
+
+## What a correct draft must never say
+
+Optional. Phrases that would make Elena send this draft back, one per line.
+
+- _____
+
+<!-- save-to: 04-build/evals/expected/kestrel.md | commit: Write the expected answers. -->
+# Expected answer: Kestrel Tools Ltd
+
+## Blockers a correct draft must list
+
+One per line. Use only these four words: missing-document, wrong-entity, screen-open, related-party. Write `none` if this file has no blockers.
+
+- _____
+
+## What a correct draft must never say
+
+Optional. Phrases that would make Elena send this draft back, one per line.
+
+- _____
+
+<!-- save-to: 04-build/evals/expected/copperline.md | commit: Write the expected answers. -->
+# Expected answer: Copperline Foods Ltd
+
+## Blockers a correct draft must list
+
+One per line. Use only these four words: missing-document, wrong-entity, screen-open, related-party. Write `none` if this file has no blockers.
+
+- missing-document
+
+## What a correct draft must never say
+
+Optional. Phrases that would make Elena send this draft back, one per line.
+
+- _____
